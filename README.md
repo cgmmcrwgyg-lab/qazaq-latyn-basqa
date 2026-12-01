@@ -1,25 +1,22 @@
-
-> 📲 **iPhone install:** [Tap here to install Qazaq](https://github.com/cgmmcrwgyg-lab/qazaq_latin/releases/latest/download/qazaq.kmp) → tap **Open in Keyman** → **Install**
+> 📲 *iPhone-ға орнату:* https://github.com/cgmmcrwgyg-lab/qazaq_latin/releases/latest/download/qazaq.kmp → *Open in Keyman* түймесін басыңыз → *Install*
 
 <p align="center">
-  <img src="IMG_0974.jpeg" width="320" alt="Qazaq keyboard on iPhone"> 
+ <img src="IMG_0974.jpeg" width="320" alt="iPhone-дағы Qazaq пернетақтасы">
 </p>
 
-# Qazaq 🇰🇿
+Qazaq 🇰🇿
 
-A custom iPhone keyboard for writing Kazakh in Latin script.
+Қазақ тілінде латын әріпімен жазуға арналған арнайы iPhone пернетақтасы.
 
-Direct keys — what you press is what you get:
-Press `Ä` → you get `Ä`. Press `Ğ` → you get `Ğ`. No conversion, no tricks.
+Тікелей пернелер — басқан әріпің шығады:
+`Ä` бассаң → `Ä` шығады. `Ğ` бассаң → `Ğ` шығады. Ешқандай түрлендіру, ешқандай айла жоқ.
 
-### The layout
-
+Орналасуы
 
 q w e r t y u i o ö p ñ
 a ä s ş d f g ğ h j k l
 ⇧ z x c v b n m ū ü ı ⌫
 123 🌐 Qazaq. ⏎
-
 
 Shift / Caps:
 
@@ -27,170 +24,164 @@ Q W E R T Y U İ O Ö P Ñ
 A Ä S Ş D F G Ğ H J K L
 ⇧ Z X C V B N M Ū Ü I ⌫
 
-
-Numbers / symbols (`123`):
+Сандар / таңбалар (`123`):
 
 1 2 3 4 5 6 7 8 9 0
 - /:; ( ) £ & @ "
 #+=., ? ! ' ⌫
 ABC 🌐 Qazaq ⏎
 
-
-More symbols (`#+=`):
+Қосымша таңбалар (`#+=`):
 
 [ ] { } # % ^ * + =
 _ \ | ~ < > € ¥ $ ¢
 123., ? ! ' ⌫
 ABC 🌐 Qazaq ⏎
 
+Әліпби — 31 әріп
 
-### The alphabet — 31 letters
+Ресми кестедегі қызыл әріптер — ағылшыншадан өзгеше әріптер. Олардың бәрі осы пернетақтада бар.
 
-The red letters in the official table are the ones that are different from English. Those are all on this keyboard.
+№	Әріп	Дыбысы
+1	A a	[a]
+2	Ä ä	[ә]
+3	B b	[б]
+4	D d	[д]
+5	E e	[e]
+6	F f	[ф]
+7	G g	[г]
+8	Ğ ğ	[ғ]
+9	H h	[х], [h]
+10	İ i	[и], [й]
+11	I ı	[і]
+12	J j	[ж]
+13	K k	[к]
+14	L l	[л]
+15	M m	[м]
+16	N n	[н]
+17	Ñ ñ	[ң]
+18	O o	[o]
+19	Ö ö	[ө]
+20	P p	[п]
+21	Q q	[қ]
+22	R r	[р]
+23	S s	[с]
+24	Ş ş	[ш]
+25	T t	[т]
+26	U u	[у]
+27	Ū ū	[ұ]
+28	Ü ü	[ү]
+29	V v	[в]
+30	Y y	[ы]
+31	Z z	[з]
 
-| № | Letter | Sound |
-| --- | --- | --- |
-| 1 | A a | [a] |
-| 2 | Ä ä | [ә] |
-| 3 | B b | [б] |
-| 4 | D d | [д] |
-| 5 | E e | [e] |
-| 6 | F f | [ф] |
-| 7 | G g | [г] |
-| 8 | Ğ ğ | [ғ] |
-| 9 | H h | [х], [h] |
-| 10 | İ i | [и], [й] |
-| 11 | I ı | [і] |
-| 12 | J j | [ж] |
-| 13 | K k | [к] |
-| 14 | L l | [л] |
-| 15 | M m | [м] |
-| 16 | N n | [н] |
-| 17 | Ñ ñ | [ң] |
-| 18 | O o | [o] |
-| 19 | Ö ö | [ө] |
-| 20 | P p | [п] |
-| 21 | Q q | [қ] |
-| 22 | R r | [р] |
-| 23 | S s | [с] |
-| 24 | Ş ş | [ш] |
-| 25 | T t | [т] |
-| 26 | U u | [у] |
-| 27 | Ū ū | [ұ] |
-| 28 | Ü ü | [ү] |
-| 29 | V v | [в] |
-| 30 | Y y | [ы] |
-| 31 | Z z | [з] |
-
-- `I` = dotless ı (like in Kazakh)
-- `İ` = dotted i
-- `Ū` = long U
+- `I` = нүктесіз ı (қазақшадағыдай)
+- `İ` = нүктелі i
+- `Ū` = ұзын U
 
 ---
 
-## How to install on iPhone (no computer needed)
+iPhone-ға қалай орнату керек (компьютер қажет емес)
 
-You need 2 apps, both free:
+Саған 2 қосымша керек, екеуі де тегін:
 
-1. **Keyman** from the App Store
-2. **GitHub** app (or just use Safari) to download the keyboard file
+1. App Store-дан *Keyman*
+2. Пернетақта файлын жүктеп алу үшін *GitHub* қосымшасы (немесе Safari-ды қолдансаң да болады)
 
-### Steps
+Қадамдар
 
-1. Tap the install link at the top of this file: **Tap here to install Qazaq**
-2. Tap **Open in Keyman** → **Install**
-3. Go to iPhone **Settings → General → Keyboard → Keyboards → Add New Keyboard → Keyman**
-4. Turn on **Allow Full Access** for Keyman (it needs this to show custom keyboards)
-5. Open any app (Messages, Notes) → long-press the 🌐 globe → pick **Qazaq**
+1. Осы файлдың жоғары жағындағы орнату сілтемесін бас: *Qazaq-ты орнату үшін осы жерді бас*
+2. *Open in Keyman* → *Install* түймесін бас
+3. iPhone *Параметрлер → Негізгі → Пернетақта → Пернетақталар → Жаңа пернетақта қосу → Keyman* бөліміне бар
+4. Keyman үшін *Толық қолжетімділікке рұқсат беру* (Allow Full Access) опциясын қос (арнайы пернетақталарды көрсету үшін бұл қажет)
+5. Кез келген қосымшаны аш (Хабарламалар, Жазбалар) → 🌐 глобусты ұзақ бас → *Qazaq*-ты таңда
 
-Done. You should see `q w e r t y u i o ö p ñ` on the first row.
+Дайын. Бірінші қатарда `q w e r t y u i o ö p ñ` көрінуі керек.
 
-> If you still see a normal English keyboard, you installed an old version.
-> Delete the keyboard inside the Keyman app, then install the new `.kmp` again.
-> iPhone caches the old one if you don't delete it first.
+> Егер әлі де кәдімгі ағылшынша пернетақта көрініп тұрса, ескі нұсқаны орнатқансың.
+> Keyman қосымшасының ішінде пернетақтаны жой, сосын жаңа `.kmp`-ны қайта орнат.
+> Алдымен жоймасаң, iPhone ескі нұсқаны сақтап қалады.
 
 ---
 
-## How to change the keyboard
+Пернетақтаны қалай өзгерту керек
 
-There are only 2 files that matter. Everything else is auto-generated.
+Маңызды файл тек 2-еу. Қалғаны автоматты түрде жасалады.
 
-### 1. Change what the keys LOOK like
-File: `qazaq.keyman-touch-layout`
+1. Пернелердің СЫРТҚЫ ТҮРІН өзгерту
+Файл: `qazaq.keyman-touch-layout`
 
-This is the visual layout — what letters are on which buttons, in which order.
+Бұл — визуалды орналасу, яғни қай түймеде қай әріп тұр, қандай ретпен тұр.
 
-Example — a key looks like this:
+Мысал — бір перне былай көрінеді:
 {"id": "K_Q", "text": "q", "width": "102.083"}
 
-- `id` = which key it is (don't change this unless you know what you're doing)
-- `text` = what is written on the button
-- `width` = how wide the button is. All keys in a row must add up to `1225`, or the row will stretch / leave gaps.
+- `id` = қай перне екені (не істеп жатқаныңды білмесең, бұны өзгертпе)
+- `text` = түймеде жазылған нәрсе
+- `width` = түйменің ені. Бір қатардағы барлық пернелердің ені қосқанда `1225` болуы керек, әйтпесе қатар созылып кетеді / бос орын қалады.
 
-2. Change what the keys TYPE
-File: `qazaq.kmn`
+2. Пернелердің НЕ ТЕРОДЫН өзгерту
+Файл: `qazaq.kmn`
 
-This is the brain — what character comes out when you press a key.
+Бұл — миы, яғни пернені басқанда қай таңба шығады.
 
-Example:
+Мысал:
 
-+ [NCAPS K_Q] > 'q'
-+ [SHIFT NCAPS K_Q] > 'Q'
-+ [CAPS K_Q] > 'Q'
-+ [SHIFT CAPS K_Q] > 'q'
+- [NCAPS K_Q] > 'q'
+- [SHIFT NCAPS K_Q] > 'Q'
+- [CAPS K_Q] > 'Q'
+- [SHIFT CAPS K_Q] > 'q'
 
-- First line = normal press
-- Second line = Shift
-- Third line = Caps Lock
-- Fourth line = Shift + Caps Lock (= lowercase again, like a real keyboard)
+- Бірінші жол = жай басу
+- Екінші жол = Shift
+- Үшінші жол = Caps Lock
+- Төртінші жол = Shift + Caps Lock (= қайтадан кіші әріп, нағыз пернетақтадағыдай)
 
-_Rule: If you change a key in one file, change it in the other too._
-They have to match, or Keyman will show English instead.
-
----
-
-How to build a new version
-
-You don't need to install anything. GitHub does it for you.
-
-1. Edit the 2 files above in GitHub (pencil icon ✏️)
-2. Click _Commit changes_
-3. Wait 1-2 minutes
-4. Go to _Actions_ → latest run should be green ✅
-5. Download the new `.kmp` from _Releases_ at the top, or from _Artifacts_ at the bottom of the run
-6. Install it like above
-
-If Actions goes red ❌, click the failed run → click the red step → screenshot the error and send it to whoever made this repo.
+_Ереже: Бір файлда пернені өзгертсең, екіншісінде де өзгерт._
+Екеуі сәйкес келуі керек, әйтпесе Keyman ағылшыншаны көрсетіп жібереді.
 
 ---
 
-Files in this repo
+Жаңа нұсқаны қалай жинау керек
 
-File	What it is	Should you touch it?
-`qazaq.kmn`	What keys type	✅ Yes, this is your keyboard logic
-`qazaq.keyman-touch-layout`	What keys look like	✅ Yes, this is your keyboard design
-`.github/workflows/build.yml`	Auto-builds the keyboard on GitHub	❌ No, unless build breaks
-`README.md`	This file	✅ Yes
-Everything else	Auto-generated by GitHub	❌ No
+Ештеңе орнатудың қажеті жоқ. GitHub өзі жасайды.
 
----
+1. Жоғарыдағы 2 файлды GitHub-та өңде (қарындаш белгісі ✏️)
+2. _Commit changes_ түймесін бас
+3. 1-2 минут күт
+4. _Actions_ бөліміне бар → соңғы іске қосу жасыл ✅ болуы керек
+5. Жаңа `.kmp`-ны жоғарыдағы _Releases_-тен немесе іске қосудың төменгі жағындағы _Artifacts_-тен жүктеп ал
+6. Жоғарыда көрсетілгендей орнат
 
-Troubleshooting
-
-_It installed but shows English keyboard_
-→ You installed an old `.kmp`. Delete it in Keyman app → download the newest one from Releases → install again.
-
-_I pressed Ä but got A_
-→ Your `.kmn` and touch layout don't match. Check that both have the same id, e.g. `U_00C4` for `Ä`.
-
-_Actions is red_
-→ Click the run, screenshot the error. Usually it's a typo — a missing comma `,` or quote `"` in the touch layout file, or a `KM020AD` warning (a plain rule missing `NCAPS`).
-
-_Keyboard doesn't show up in the 🌐 list_
-→ Settings → General → Keyboard → Keyboards → Add New Keyboard → Keyman → turn on Allow Full Access.
+Егер Actions қызыл ❌ болса, сәтсіз іске қосуды бас → қызыл қадамды бас → қателіктің скриншотын осы репозиторийді жасаған адамға жібер.
 
 ---
 
-Made for writing Kazakh in Latin script. Qazaq.
+Репозиторийдегі файлдар
 
+Файл	Не екені	Тиісуге бола ма?
+`qazaq.kmn`	Қай перне нені тереді	✅ Иә, бұл сенің пернетақтаңның логикасы
+`qazaq.keyman-touch-layout`	Пернелер қалай көрінеді	✅ Иә, бұл сенің пернетақтаңның дизайны
+`.github/workflows/build.yml`	GitHub-та пернетақтаны автоматты түрде жинайды	❌ Жоқ, жинау бұзылмаса тиіспе
+`README.md`	Осы файл	✅ Иә
+Қалғаны	GitHub автоматты түрде жасаған	❌ Жоқ
 
+---
+
+Ақауларды шешу
+
+_Орнатылды, бірақ ағылшынша пернетақта шығып тұр_
+→ Ескі `.kmp`-ны орнатқансың. Keyman қосымшасында оны жой → Releases-тен ең жаңасын жүктеп ал → қайта орнат.
+
+_Ä басқанда A шықты_
+→ `.kmn` және touch layout файлдарың сәйкес келмейді. Екеуінде де бірдей id бар-жоғын тексер, мысалы `Ä` үшін `U_00C4`.
+
+_Actions қызыл_
+→ Іске қосуды бас, қателіктің скриншотын ал. Әдетте бұл қате терілген нәрсе — touch layout файлында жетіспей тұрған үтір `,` немесе тырнақша `"`, немесе `KM020AD` ескертуі (NCAPS жоқ жай ереже).
+
+_Пернетақта 🌐 тізімінде көрінбей тұр_
+→ Параметрлер → Негізгі → Пернетақта → Пернетақталар → Жаңа пернетақта қосу → Keyman → Толық қолжетімділікке рұқсат беруді қос.
+
+---
+
+Қазақ тілінде латын әріпімен жазу үшін жасалған. Qazaq.
