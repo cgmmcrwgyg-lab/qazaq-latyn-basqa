@@ -17,10 +17,10 @@
               { "id": "K_Y", "text": "y", "width": "102.083" },
               { "id": "K_U", "text": "u", "width": "102.083" },
               { "id": "U_0130", "text": "i", "width": "102.083" },
+              { "id": "K_I", "text": "ı", "width": "102.083" },
               { "id": "K_O", "text": "o", "width": "102.083" },
               { "id": "U_00D6", "text": "ö", "width": "102.083" },
-              { "id": "K_P", "text": "p", "width": "102.083" },
-              { "id": "U_00D1", "text": "ñ", "width": "102.083" }
+              { "id": "K_P", "text": "p", "width": "102.083" }
             ]
           },
           {
@@ -50,10 +50,10 @@
               { "id": "K_V", "text": "v", "width": "102.083" },
               { "id": "K_B", "text": "b", "width": "102.083" },
               { "id": "K_N", "text": "n", "width": "102.083" },
+              { "id": "U_00D1", "text": "ñ", "width": "102.083" },
               { "id": "K_M", "text": "m", "width": "102.083" },
               { "id": "U_016A", "text": "ū", "width": "102.083" },
               { "id": "U_00DC", "text": "ü", "width": "102.083" },
-              { "id": "K_I", "text": "ı", "width": "102.083" },
               { "id": "K_BKSP", "text": "⌫", "sp": "1", "width": "102.083" }
             ]
           },
@@ -84,10 +84,10 @@
               { "id": "K_Y", "text": "Y", "width": "102.083" },
               { "id": "K_U", "text": "U", "width": "102.083" },
               { "id": "U_0130", "text": "İ", "width": "102.083" },
+              { "id": "K_I", "text": "I", "width": "102.083" },
               { "id": "K_O", "text": "O", "width": "102.083" },
               { "id": "U_00D6", "text": "Ö", "width": "102.083" },
-              { "id": "K_P", "text": "P", "width": "102.083" },
-              { "id": "U_00D1", "text": "Ñ", "width": "102.083" }
+              { "id": "K_P", "text": "P", "width": "102.083" }
             ]
           },
           {
@@ -117,10 +117,10 @@
               { "id": "K_V", "text": "V", "width": "102.083" },
               { "id": "K_B", "text": "B", "width": "102.083" },
               { "id": "K_N", "text": "N", "width": "102.083" },
+              { "id": "U_00D1", "text": "Ñ", "width": "102.083" },
               { "id": "K_M", "text": "M", "width": "102.083" },
               { "id": "U_016A", "text": "Ū", "width": "102.083" },
               { "id": "U_00DC", "text": "Ü", "width": "102.083" },
-              { "id": "K_I", "text": "I", "width": "102.083" },
               { "id": "K_BKSP", "text": "⌫", "sp": "1", "width": "102.083" }
             ]
           },
@@ -151,10 +151,10 @@
               { "id": "K_Y", "text": "Y", "width": "102.083" },
               { "id": "K_U", "text": "U", "width": "102.083" },
               { "id": "U_0130", "text": "İ", "width": "102.083" },
+              { "id": "K_I", "text": "I", "width": "102.083" },
               { "id": "K_O", "text": "O", "width": "102.083" },
               { "id": "U_00D6", "text": "Ö", "width": "102.083" },
-              { "id": "K_P", "text": "P", "width": "102.083" },
-              { "id": "U_00D1", "text": "Ñ", "width": "102.083" }
+              { "id": "K_P", "text": "P", "width": "102.083" }
             ]
           },
           {
@@ -184,10 +184,10 @@
               { "id": "K_V", "text": "V", "width": "102.083" },
               { "id": "K_B", "text": "B", "width": "102.083" },
               { "id": "K_N", "text": "N", "width": "102.083" },
+              { "id": "U_00D1", "text": "Ñ", "width": "102.083" },
               { "id": "K_M", "text": "M", "width": "102.083" },
               { "id": "U_016A", "text": "Ū", "width": "102.083" },
               { "id": "U_00DC", "text": "Ü", "width": "102.083" },
-              { "id": "K_I", "text": "I", "width": "102.083" },
               { "id": "K_BKSP", "text": "⌫", "sp": "1", "width": "102.083" }
             ]
           },
