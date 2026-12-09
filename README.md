@@ -1,4 +1,4 @@
-> 📲 *iPhone-ға немесе Android-қа орнату:* https://github.com/cgmmcrwgyg-lab/qazaq_latin/releases/latest/download/qazaq.kmp → *Open in Keyman* түймесін басыңыз → *Install*
+> 📲 *iPhone-ға немесе Android-қа орнату:* https://github.com/cgmmcrwgyg-lab/qazaq-latyn-basqa/releases/latest/download/qazaq.kmp → *Open in Keyman* түймесін басыңыз → *Install*
 
 <p align="center">
  <img src="EF8AE288-2E01-4242-A266-4BEE7F578E3B.jpeg" width="320" alt="iPhone-дағы Qazaq пернетақтасы">
